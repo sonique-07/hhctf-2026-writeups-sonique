@@ -17,6 +17,6 @@ Flags follow the `HHCTF{...}` format.
 | In Full Bloom | — | `HHCTF{catharanthus_roseus_cure_illness}` | — |
 | Genetic Sequencing | — | `HHCTF{b0t4n1c4l_dn4_s3qu3nc3}` | — |
 | Where It All Started | — | `HHCTF{Kikugashima}` | — |
-| Book of Old | — | `HHCTF{it_again_particles_divides}` | — |
+| Book of Old | — | `HHCTF{it_again_particles_divides}` | — | | [View](osint/book-of-old/README.md) |
 | The Forbidden Garden | OSINT | `HHCTF{THE_GARDEN_REMEMBERS}` | [View](osint/the-forbidden-garden/README.md) |
 | A Memorable Garden | Forensics | `HHCTF{kirstenbosch_national_botanical_garden}` | [View](forensics/a-memorable-garden/README.md) |
