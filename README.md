@@ -1,16 +1,22 @@
-# A Memorable Garden
+# HHCTF 2026 Writeups
 
-- **Category:** Forensics
-- **Flag:** `HHCTF{kirstenbosch_national_botanical_garden}`
-<kbd>
-  <img src="garden.jpg" alt="Kirstenbosch National Botanical Garden" width="300">
-  
-  
-  <img src="f1fe7351-9063-4a14-9f7b-91fa9e101293.jpg" alt="strings command output" width="300">
-  <img src="1d4d6399-6f97-447c-92e1-8acf3b99ab6c.png" alt="strings command output" width="300">
-</kbd>
-## What I Did
+Writeups and notes for **HHCTF 2026** challenges.
 
-- Checked `garden.jpg` metadata with `exiftool garden.jpg` and found GPS coordinates (`33°59'16.49"S, 18°25'59.42"E`) matching **Kirstenbosch National Botanical Garden** near Table Mountain.
-- Ran `strings garden.jpg` and found `"The photo is the flag"`.
-- Put the garden name into the flag format: `HHCTF{kirstenbosch_national_botanical_garden}`.
+## Flag Format
+Flags follow the `HHCTF{...}` format.
+
+## Solved Challenges (11)
+
+| Challenge | Category | Flag | Writeup |
+| :--- | :--- | :--- | :--- |
+| Golden Sunflowers | — | `HHCTF{qu4ntum_c0mput1ng_1s_tr1cky}` | — |
+| The Invitation | — | `HHCTF{60sek}` | — |
+| Unknown Destination | — | `HHCTF{xx_international_botanical_congress}` | — |
+| The Digital Footprint | — | `HHCTF{digital_footprint_master}` | — |
+| Notebook Page | — | `HHCTF{zeckendorf_no_neighbours}` | — |
+| In Full Bloom | — | `HHCTF{catharanthus_roseus_cure_illness}` | — |
+| Genetic Sequencing | — | `HHCTF{b0t4n1c4l_dn4_s3qu3nc3}` | — |
+| Where It All Started | — | `HHCTF{Kikugashima}` | — |
+| Book of Old | — | `HHCTF{it_again_particles_divides}` | — |
+| The Forbidden Garden | — | `HHCTF{THE_GARDEN_REMEMBERS}` | — |
+| A Memorable Garden | Forensics | `HHCTF{kirstenbosch_national_botanical_garden}` | [View](forensics/a-memorable-garden/README.md) |
