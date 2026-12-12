@@ -9,7 +9,7 @@ Flags follow the `HHCTF{...}` format.
 
 | Challenge | Category | Flag | Writeup |
 | :--- | :--- | :--- | :--- |
-| Golden Sunflowers | — | `HHCTF{qu4ntum_c0mput1ng_1s_tr1cky}` | — |
+| Golden Sunflowers | Crypto | `HHCTF{qu4ntum_c0mput1ng_1s_tr1cky}` | [View](crypto/golden-sunflowers/README.md) |
 | The Invitation | — | `HHCTF{60sek}` | — |
 | Unknown Destination | OSINT | `HHCTF{xx_international_botanical_congress}` | [View](osint/unknown-destination/README.md) |
 | The Digital Footprint | OSINT | `HHCTF{digital_footprint_master}` | [View](osint/the-digital-footprint/README.md) |
