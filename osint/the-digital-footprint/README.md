@@ -6,7 +6,7 @@
 - **Flag:** `HHCTF{digital_footprint_master}`
 
 <kbd>
-  <img src="20572dd1-a8af-4af6-b9fd-da2e2ae46805.png" alt="The Digital Footprint challenge card" width="600">
+  <img src="71ff495f-b46c-4834-8670-99ed0c465ca8.png" alt="The Digital Footprint challenge card" width="600">
 </kbd>
 
 ## Overview
@@ -26,7 +26,7 @@ Following a security incident at the Botanical Garden, IT recovered an encrypted
 <details>
   <summary>Click to view wordlist generation and John the Ripper output</summary>
   <br>
-  <img src="71ff495f-b46c-4834-8670-99ed0c465ca8.png" alt="Generating custom wordlist and cracking secret_archive.zip with John the Ripper" width="750">
+  <img src="20572dd1-a8af-4af6-b9fd-da2e2ae46805.png" alt="Generating custom wordlist and cracking secret_archive.zip with John the Ripper" width="750">
 </details>
 
 3. **Extract & Inspect the Recovered Files**
