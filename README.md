@@ -18,5 +18,5 @@ Flags follow the `HHCTF{...}` format.
 | Genetic Sequencing | — | `HHCTF{b0t4n1c4l_dn4_s3qu3nc3}` | — |
 | Where It All Started | — | `HHCTF{Kikugashima}` | — |
 | Book of Old | — | `HHCTF{it_again_particles_divides}` | — |
-| The Forbidden Garden | — | `HHCTF{THE_GARDEN_REMEMBERS}` | — | [View](forensics/a-memorable-garden/README.md |
+| The Forbidden Garden | — | `HHCTF{THE_GARDEN_REMEMBERS}` | — | [View](osint/the-forbidden-garden/README.md |
 | A Memorable Garden | Forensics | `HHCTF{kirstenbosch_national_botanical_garden}` | [View](forensics/a-memorable-garden/README.md) |
