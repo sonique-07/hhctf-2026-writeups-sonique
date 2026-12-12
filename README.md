@@ -13,9 +13,9 @@ Flags follow the `HHCTF{...}` format.
 | The Invitation | OSINT | `HHCTF{60sek}` | [View](osint/the-invitation/README.md) |
 | Unknown Destination | OSINT | `HHCTF{xx_international_botanical_congress}` | [View](osint/unknown-destination/README.md) |
 | The Digital Footprint | OSINT | `HHCTF{digital_footprint_master}` | [View](osint/the-digital-footprint/README.md) |
-| Notebook Page | — | `HHCTF{zeckendorf_no_neighbours}` | — |
+| Notebook Page | Crypto | `HHCTF{zeckendorf_no_neighbours}` | [View](crypto/notebook-page/README.md) |
 | In Full Bloom | — | `HHCTF{catharanthus_roseus_cure_illness}` | — |
-| Genetic Sequencing | — | `HHCTF{b0t4n1c4l_dn4_s3qu3nc3}` | — |
+| Genetic Sequencing | Crypto | `HHCTF{b0t4n1c4l_dn4_s3qu3nc3}` | [View](crypto/genetic-sequencing/README.md) |
 | Where It All Started | OSINT | `HHCTF{Kikugashima}` | [View](osint/where-it-all-started/README.md) |
 | Book of Old | OSINT | `HHCTF{it_again_particles_divides}` | [View](osint/book-of-old/README.md) |
 | The Forbidden Garden | OSINT | `HHCTF{THE_GARDEN_REMEMBERS}` | [View](osint/the-forbidden-garden/README.md) |
