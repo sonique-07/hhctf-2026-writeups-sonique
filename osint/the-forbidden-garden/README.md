@@ -6,7 +6,7 @@
 - **Flag:** `HHCTF{THE_GARDEN_REMEMBERS}`
 
 <kbd>
-  <img src="challenge-card.png" alt="The Forbidden Garden challenge card" width="600">
+  <img src="challenge-card.png.png" alt="The Forbidden Garden challenge card" width="600">
 </kbd>
 
 <br><br>
@@ -41,7 +41,7 @@ The challenge provides an illustration of the Poison Garden gate (`forbidden-gat
 <details>
   <summary>Click to view Fragment 02 terminal screenshot</summary>
   <br>
-  <img src="fragment-02.png" alt="Fragment 02 solved with 29/06/1972" width="750">
+  <img src="Screenshot 2026-12-12 005552.png" alt="Fragment 02 solved with 29/06/1972" width="750">
 </details>
 
 ---
@@ -53,7 +53,7 @@ The challenge provides an illustration of the Poison Garden gate (`forbidden-gat
 <details>
   <summary>Click to view Fragment 03 terminal screenshot</summary>
   <br>
-  <img src="fragment-03.png" alt="Fragment 03 solved with Aarvold" width="750">
+  <img src="Screenshot 2026-12-12 005738.png" alt="Fragment 03 solved with Aarvold" width="750">
 </details>
 
 ---
@@ -65,7 +65,7 @@ The challenge provides an illustration of the Poison Garden gate (`forbidden-gat
 <details>
   <summary>Click to view Fragment 04 terminal screenshot</summary>
   <br>
-  <img src="fragment-04.png" alt="Fragment 04 solved with John Hadland" width="750">
+  <img src="Screenshot 2026-12-12 005818.png" alt="Fragment 04 solved with John Hadland" width="750">
 </details>
 
 ---
@@ -75,7 +75,7 @@ The challenge provides an illustration of the Poison Garden gate (`forbidden-gat
 - **Input:** `Bovingdon bug_thallium`
 
 <kbd>
-  <img src="fragment-05-flag.png" alt="Fragment 05 solved and final flag HHCTF{THE_GARDEN_REMEMBERS}" width="750">
+  <img src="Screenshot 2026-12-12 005901.png" alt="Fragment 05 solved and final flag HHCTF{THE_GARDEN_REMEMBERS}" width="750">
 </kbd>
 
 ## Flag
