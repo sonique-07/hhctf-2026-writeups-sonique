@@ -3,11 +3,9 @@
 - **Category:** Forensics
 - **Flag:** `HHCTF{kirstenbosch_national_botanical_garden}`
 <kbd>
-  <img src="garden.jpg" alt="Kirstenbosch National Botanical Garden" width="600">
+  <img src="garden.jpg" alt="Kirstenbosch National Botanical Garden" width="300">
 </kbd>
 <details>
-  <summary>Click to expand full screenshot</summary>
-  <br>
   <img src="f1fe7351-9063-4a14-9f7b-91fa9e101293.jpg" alt="strings command output" width="600">
   <img src="1d4d6399-6f97-447c-92e1-8acf3b99ab6c.png" alt="strings command output" width="600">
 </details>
