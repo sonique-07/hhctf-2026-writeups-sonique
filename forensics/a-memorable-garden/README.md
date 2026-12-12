@@ -3,6 +3,7 @@
 - **Category:** Forensics
 - **Flag:** `HHCTF{kirstenbosch_national_botanical_garden}`
 <kbd>
+  <img src="image_0dfcd2.jpg" alt="A Memorable Garden" width="300">
   <img src="garden.jpg" alt="Kirstenbosch National Botanical Garden" width="300">
   
   
