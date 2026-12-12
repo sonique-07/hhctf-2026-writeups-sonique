@@ -11,7 +11,7 @@ Flags follow the `HHCTF{...}` format.
 | :--- | :--- | :--- | :--- |
 | Golden Sunflowers | — | `HHCTF{qu4ntum_c0mput1ng_1s_tr1cky}` | — |
 | The Invitation | — | `HHCTF{60sek}` | — |
-| Unknown Destination | — | `HHCTF{xx_international_botanical_congress}` | — |
+| Unknown Destination | OSINT | `HHCTF{xx_international_botanical_congress}` | [View](osint/unknown-destination/README.md) |
 | The Digital Footprint | OSINT | `HHCTF{digital_footprint_master}` | [View](osint/the-digital-footprint/README.md) |
 | Notebook Page | — | `HHCTF{zeckendorf_no_neighbours}` | — |
 | In Full Bloom | — | `HHCTF{catharanthus_roseus_cure_illness}` | — |
