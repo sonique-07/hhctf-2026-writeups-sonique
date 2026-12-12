@@ -8,7 +8,7 @@
 <details>
   <summary>Click to expand full screenshot</summary>
   <br>
-  <img src="forensics/a-memorable-garden/strings-output.png" alt="strings command output" width="900">
+  <img src="f1fe7351-9063-4a14-9f7b-91fa9e101293.jpg" alt="strings command output" width="900">
 </details>
 ## What I Did
 - Checked `garden.jpg` metadata with `exiftool garden.jpg` and found GPS coordinates (`33°59'16.49"S, 18°25'59.42"E`) matching **Kirstenbosch National Botanical Garden** near Table Mountain.
